@@ -1,0 +1,31 @@
+/*selector tag HTML*/
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(0, 0, 0);}
+h1{
+    color :rgb(0, 0, 0);
+    font-size: 70px;}
+p{
+    color :rgb(0, 0, 0);
+    text-transform: capitalize;
+    border-color: aqua;}
+h3{
+    color :rgb(255, 255, 255);
+    font-size: 20px;
+}
+
+/*class selector*/
+.red{
+    background-color: rgba(168, 201, 118, 0.36);
+    font-size:22px;
+}
+.wavy{
+    text-decoration: wavy underline rgb(170, 255, 0);
+    font-size:22px;
+}
+/*id selector*/
+#huruf-besar{
+    text-transform: uppercase;
+    border: 2px solid black;
+}
